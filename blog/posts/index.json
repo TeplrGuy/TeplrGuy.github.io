@@ -241,5 +241,17 @@
       "contoso-platform",
       "contoso-enrollments"
     ]
+  },
+  {
+    "file": "week-of-2026-12-15.html",
+    "title": "Week of December 15, 2026",
+    "date": "2026-12-15",
+    "excerpt": "Activity across 4 repositories with 100 events including 35 pushes and 37 pull requests.",
+    "tags": [
+      "contoso-university-infrastructure",
+      "Cx-Innovation-Hub-IF-Baseline",
+      "contoso-university-frontend",
+      "contoso-university-backend"
+    ]
   }
 ]
